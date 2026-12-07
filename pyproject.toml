@@ -1,7 +1,7 @@
 [project]
 name = "forest-covertype"
 version = "0.1.0"
-description = "Add your description here"
+description = "sklearn forest covtype dataset classification exercise"
 readme = "README.md"
 authors = [
     { name = "gregorioD", email = "gregoriotomasdiaz@gmail.com" }
